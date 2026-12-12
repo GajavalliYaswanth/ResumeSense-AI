@@ -10,3 +10,14 @@ An end-to-end NLP & Full-Stack web application that evaluates candidate resumes 
 - **Machine Learning / NLP:** Python, Scikit-Learn (TF-IDF, Cosine Similarity), Regex NER
 - **Backend API:** FastAPI, Uvicorn, Pydantic
 - **Frontend:** HTML5, CSS3, Vanilla JavaScript (Fetch API)
+
+## How to Run Locally
+1. Navigate to `backend/` and install dependencies:
+   ```bash
+   pip install -r requirements.txt
+   ```
+2. Start the FastAPI server:
+   ```bash
+   uvicorn app:app --reload
+   ```
+3. Open `frontend/index.html` in any web browser.
